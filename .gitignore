@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 *.log
+
+# מפתחות אמיתיים נשארים רק במחשב המקומי
+js/config.js
