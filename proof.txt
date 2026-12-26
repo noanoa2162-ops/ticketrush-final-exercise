@@ -1,0 +1,76 @@
+### git worktree list
+C:/Users/user1/ticketrush                    d485c0d [main]
+C:/Users/user1/ticketrush-early-access       fb8c8db [feature/early-access]
+C:/Users/user1/ticketrush-hotfix-event-date  1557eaf [hotfix/event-date]
+C:/Users/user1/ticketrush-hotfix-price       0434e29 [hotfix/price]
+C:/Users/user1/ticketrush-review-noa         a5d02c5 [review/noa-refund]
+C:/Users/user1/ticketrush-security           ced68e6 [security/untrack-api-key]
+C:/Users/user1/ticketrush-waitlist           57cf026 [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access      fb8c8db (C:/Users/user1/ticketrush-early-access) feat: raise the club member limit from 4 to 6 tickets
++ feature/waitlist          57cf026 (C:/Users/user1/ticketrush-waitlist) feat: add joinWaitlist for sold-out shows
++ hotfix/event-date         1557eaf (C:/Users/user1/ticketrush-hotfix-event-date) fix: correct concert date in events.js
++ hotfix/price              0434e29 (C:/Users/user1/ticketrush-hotfix-price) Revert "perf: faster price formatting"
+* main                      d485c0d [origin/main: ahead 16] Merge branch 'feature/waitlist': waitlist for sold-out shows
++ review/noa-refund         a5d02c5 (C:/Users/user1/ticketrush-review-noa) docs: review noa/refund and request changes
++ security/untrack-api-key  ced68e6 (C:/Users/user1/ticketrush-security) security: stop tracking js/config.js with the payment API key
+  remotes/origin/dana/promo d4b1e35 test: add student discount tests
+  remotes/origin/main       6e5b25d feat: friendlier message for empty quantity
+  remotes/origin/noa/refund f7e8785 test: refund tests
+  remotes/origin/ruth/fixes fee9f58 wip: try new fonts
+
+### git log --graph --oneline --all -n 80
+*   d485c0d (HEAD -> main, tag: v1.1) Merge branch 'feature/waitlist': waitlist for sold-out shows
+|\  
+| * 57cf026 (feature/waitlist) feat: add joinWaitlist for sold-out shows
+* |   c7b46b1 Merge branch 'feature/early-access': club member sale and student discount
+|\ \  
+| * | fb8c8db (feature/early-access) feat: raise the club member limit from 4 to 6 tickets
+| * |   7fe2202 Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| |\ \  
+| | * | d4b1e35 (origin/dana/promo) test: add student discount tests
+| | * | 0841085 feat: student discount (15%)
+| * | |   ca6db1f Merge branch 'main' into feature/early-access: bring in the price display fix
+| |\ \ \  
+| | | |/  
+| | |/|   
+| * | | 923324e feat: return null for order quantities outside the allowed range
+| * | | d644849 feat: give club members 20% off the ticket price
+| * | | c6f9105 feat: limit club members to 4 tickets per order
+| | |/  
+| |/|   
+* | |   4803094 Merge branch 'security/untrack-api-key': remove the payment API key from tracking
+|\ \ \  
+| * | | ced68e6 (security/untrack-api-key) security: stop tracking js/config.js with the payment API key
+|/ / /  
+* | / 1557eaf (hotfix/event-date) fix: correct concert date in events.js
+| |/  
+|/|   
+* |   4ba426c Merge branch 'hotfix/price': fix zero price on the purchase page
+|\ \  
+| |/  
+|/|   
+| * 0434e29 (hotfix/price) Revert "perf: faster price formatting"
+|/  
+| * a5d02c5 (review/noa-refund) docs: review noa/refund and request changes
+| * f7e8785 (origin/noa/refund) test: refund tests
+| * 61bfedd feat: refund calculation for cancelled orders
+|/  
+| * fee9f58 (origin/ruth/fixes) wip: try new fonts
+| * 72063d7 debug: dump state to console
+| * 20cd6a9 WIP: try removing ticket limits
+| * 8284d98 fix: correct concert date in events.js
+| * 339324e WIP: new checkout flow (do not merge)
+|/  
+* 6e5b25d (origin/main) feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 (tag: v1.0) feat: purchase page UI
+* f4c58bc feat: payment provider config
+* 2cc7e97 feat: event details data
+* 8a944f6 feat: ticket price calculation with tests
+* ed1b1e9 Initial commit: project skeleton and exercise tooling
